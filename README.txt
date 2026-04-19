@@ -10,15 +10,16 @@
 
 
 Objetivo:
-Administrar festivais de disputas de 1v1, com números de jogadores por equipe indeterminado.
+Administrar festivais de disputas de times 1v1, com números de jogadores por equipe indeterminado.
 
 Primeiro, você cadastra os jogadores de todos os times
-Depois sorteia os jogos e inicia as partidas.
+Depois sorteia os jogos (com regulador para não sair jogos do mesmo time seguidos) e inicia as partidas.
 Você pode cadastrar os GOLs marcados com nome do jogador durante a partida
 No fim de cada partida, você confirma o resultado e os pontos são calculados e exibido na pontuação.
 
 É organizado para partidas de ida e volta com todos os times. No final partidas para disputar o primeiro lugar e terceiro lugar.
-Se não me engano tem animações ou figuras de comemoração.
+Tem painel de pontuaçã e artilharia.
+Se não me engano tem animações ou figuras de comemoração. Ou devo ter tirado quando revisei.
 
 Na conta, fica registrado todos campeonatos, com o respectivo histórico
 
