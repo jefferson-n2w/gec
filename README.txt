@@ -1,4 +1,4 @@
-***Criado por Jefferson Torres em 2014 Guarujá-SP Brasil********
+***Criado por Jefferson Torres em 2016* Guarujá-SP Brasil********
 ***Revisado em 2019*********************************************
 ***Tecnologias: PHP, mySQL, javascript, html, css***************
 ***Bibliotecas: jquery******************************************
