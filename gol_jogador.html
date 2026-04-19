@@ -1,0 +1,66 @@
+<script>
+
+	function addgol(a, b){
+		
+		if((time!=undefined)&&(numero!=undefined)){		
+			$('.load').html(carregando).fadeIn(0)
+			$.post('jogo.php', {time:'{TIME}', jogador:a, numero:b}, function(e){
+				if(e==1){
+					location.reload(true)
+				}else{
+					console.log(e)
+				}
+			})
+		}else{
+			return false
+		}
+	}
+
+	$(document).ready(function(){
+		
+		ctitulo()
+		
+		$('.artilheiro .botao').click(function(){
+			
+			jogador=$('.artilheiro input[name="jogador"]').val()
+			numero=$('.artilheiro input[name="numero"]').val()
+
+			addgol(jogador, numero)
+			
+		})
+		
+		$('.artilheiro').on('keyup', 'input[name="jogador"]', function(e){
+			
+			if(e.keyCode==13){
+				jogador=$('.artilheiro input[name="jogador"]').val()
+				numero=$('.artilheiro input[name="numero"]').val()
+	
+				addgol(jogador, numero)
+			}
+			
+		})
+		
+		
+		
+		
+		
+		$('.jogadores ul li').click(function(){
+			a=$(this).find('div').html().split(' - ')
+			jogador=a[1]
+			numero=a[0]			
+			addgol(jogador, numero)
+		})
+		
+		
+		
+		
+		
+	})
+</script>
+<div class="artilheiro">
+	<h1>GOOOOOL! do {TIME}</h1>
+	<p>Quem marcou?</p>
+	<div class="inline campo c1"><input type="number" min="1" max="99" name="numero"/><div class="ctitulo">N&ordm;.</div></div>
+	<div class="inline campo c2 m-left"><input type="text" name="jogador"/><div class="ctitulo">Nome do jogador</div></div>
+	<div class="inline botao m-left"><div>OK</div></div>
+</div>

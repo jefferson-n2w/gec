@@ -1,0 +1,36 @@
+﻿{
+  "short_name": "Pizzas N2W",
+  "name": "Delivery de pizzas N2W",
+  "icons": [
+    {
+      "src": "icone_1x.png",
+      "type": "image/png",
+      "sizes": "48x48"
+    },
+    {
+      "src": "icone_2x.png",
+      "type": "image/png",
+      "sizes": "96x96"
+    },
+	{
+      "src": "icone_3x.png",
+      "type": "image/png",
+      "sizes": "144x144"
+    },
+    {
+      "src": "icone_4x.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },	
+    {
+      "src": "icone_10x.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "https://n2w.com.br/gec/",
+  "background_color": "#00CCFF",
+  "theme_color": "#00CCFF",
+  "display": "standalone"
+  
+}
